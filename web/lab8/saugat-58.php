@@ -1,7 +1,7 @@
 <?php
 // 58
 
-setcookie("username", "Saugat", time() + 3600, "/");
+setcookie("username", "Saugatu", time() + 3600, "/");
 ?>
 <!DOCTYPE html>
 <html>
