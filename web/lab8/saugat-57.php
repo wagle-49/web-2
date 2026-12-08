@@ -17,6 +17,6 @@
     }
     ?>
     <br>
-    <a href="sandhya_23_qno57set_cookie.php">Go back to set cookie</a>
+    <a href="saugat_23_qno57set_cookie.php">Go back to set cookie</a>
 </body>
 </html>
